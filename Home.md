@@ -1,0 +1,2 @@
+Veri Bilimi Nedir?
+Veri Bilimi sayesinde projemizle ilgili verileri toplar, düzenler ve yönetiriz. Çeşitli alanlardan bilgi toplayarak istediğimiz değerlere en yakın olabilecek fonksiyonları oluşturmaya çalışırız.
